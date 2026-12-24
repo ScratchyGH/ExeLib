@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Open a GGExe and play it in your browser.">
+<meta name="theme-color" content="#e1e2e0">
+<title>ExeLib</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>ExeLib</h1>
+<div class="acts">
+<button id="files" class="solid">Open file</button>
+<button id="folder">Open folder</button>
+</div>
+<input id="pickF" type="file" multiple hidden>
+<input id="pickD" type="file" webkitdirectory hidden>
+</header>
+<main>
+<button id="drop"><b>Drop a GGExe here</b><span>A folder or .ggexe with your game's .exe and files in it</span></button>
+<ul id="shelf"></ul>
+</main>
+<div id="busy" role="status" hidden><span id="what"></span><i><b id="fill"></b></i></div>
+<div id="fault" role="alert" hidden><p id="why"></p><button id="shut">Close</button></div>
+<section id="player" hidden>
+<nav>
+<strong id="title"></strong>
+<button id="again">Restart</button>
+<button id="full">Full screen</button>
+<button id="quit">Close</button>
+</nav>
+<div id="stage"></div>
+</section>
+<dialog id="info">
+<form method="dialog">
+<label>Name<input id="iname" maxlength="80" autocomplete="off"></label>
+<p id="imeta"></p>
+<div class="acts"><button value="ok" class="solid">Done</button><button value="save">Save as .ggexe</button><button value="drop" class="risk">Remove</button></div>
+</form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
